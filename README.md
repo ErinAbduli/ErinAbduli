@@ -41,4 +41,5 @@ Developer Tools:
 
 
 # 📊 GitHub Stats:
-![ErinAbduli's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ErinAbduli&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
+![My Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ErinAbduli&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
+[![My GitHub stats](https://github-stats-extended.vercel.app/api?username=ErinAbduli)](https://github.com/stats-organization/github-stats-extended)
