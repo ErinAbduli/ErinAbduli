@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi, I'm Erin Abduli</h1>
 
-👨‍💻 Software Engineer sharing about my journey and learnings in tech<br>👦 Started programming when I was 15 years old. I am currently studying Computer Science & Engineering!<br>🎨 Making stuff happen with Computers, tech, and sports<br>💭 Currently deep diving into Data & AI<br>
+👨‍💻 Full-Stack Software Engineer building real-world applications and AI-powered products.<br>🚀 Started programming at 14 and turned my curiosity for technology into a career in software engineering.<br>🧠 Passionate about Backend Engineering, System Design, Data & AI, and building scalable solutions.<br>🏋️ Beyond code, you'll probably find me at the gym, following sports, or exploring new technologies.<br>
 
 
 ## 🌐 Socials:
